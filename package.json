@@ -1,0 +1,57 @@
+{
+  "name": "predawn-terminal-theme",
+  "displayName": "Predawn Terminal",
+  "description": "Warm dark and light themes for VS Code, built for an appealing and readable coding experience night or day.",
+  "version": "1.0.0",
+  "publisher": "YOUR-PUBLISHER-ID",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/dikayx/predawn-vscode.git"
+  },
+  "bugs": {
+    "url": "https://github.com/dikayx/predawn-vscode/issues"
+  },
+  "homepage": "https://github.com/dikayx/predawn-vscode#readme",
+  "engines": {
+    "vscode": "^1.75.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "keywords": [
+    "theme",
+    "color-theme",
+    "dark theme",
+    "light theme",
+    "predawn",
+    "warm"
+  ],
+  "icon": "images/icon.png",
+  "galleryBanner": {
+    "color": "#1b1d1e",
+    "theme": "dark"
+  },
+  "contributes": {
+    "themes": [
+      {
+        "label": "Predawn Dark",
+        "uiTheme": "vs-dark",
+        "path": "./themes/predawn-dark-color-theme.json"
+      },
+      {
+        "label": "Predawn Light",
+        "uiTheme": "vs",
+        "path": "./themes/predawn-light-color-theme.json"
+      }
+    ]
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "check": "npm run build && node scripts/check.mjs",
+    "package": "npm run check && vsce package"
+  },
+  "devDependencies": {
+    "@vscode/vsce": "4.1.1"
+  }
+}
