@@ -11,7 +11,7 @@ def palette_page():
     rows = ''
     for kind, p in pal.items():
         cells = ''.join(f'<div><i style="background:{p[k]}"></i><b>{n}</b><span>{p[k]}</span></div>' for k, n in NAMES)
-        rows += f'<section style="background:{p["bg"]};color:{p["fg"]}"><h2>Predawn {kind.title()}</h2><main>{cells}</main></section>'
+        rows += f'<section style="background:{p["bg"]};color:{p["fg"]}"><h2>Predawn Ember {kind.title()}</h2><main>{cells}</main></section>'
     return f'''<style>body{{margin:0;width:1200px;font:14px monospace}}section{{padding:24px}}h2{{margin:0 0 16px}}
 main{{display:grid;grid-template-columns:repeat(10,1fr);gap:10px}}i{{display:block;height:80px;border-radius:8px;border:1px solid #8886}}
 b,span{{display:block;margin-top:6px}}</style>{rows}'''

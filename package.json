@@ -1,9 +1,9 @@
 {
-  "name": "predawn-terminal-theme",
-  "displayName": "Predawn Terminal",
-  "description": "Warm dark and light themes for VS Code, built for an appealing and readable coding experience night or day.",
+  "name": "predawn-ember",
+  "displayName": "Predawn Ember",
+  "description": "Warm dark and light themes for Visual Studio Code. Based on the Predawn theme for Sublime Text.",
   "version": "1.0.1",
-  "publisher": "YOUR-PUBLISHER-ID",
+  "publisher": "dikayx",
   "license": "MIT",
   "repository": {
     "type": "git",
@@ -25,6 +25,7 @@
     "dark theme",
     "light theme",
     "predawn",
+    "ember",
     "warm"
   ],
   "icon": "images/icon.png",
@@ -35,12 +36,12 @@
   "contributes": {
     "themes": [
       {
-        "label": "Predawn Dark",
+        "label": "Predawn Ember Dark",
         "uiTheme": "vs-dark",
         "path": "./themes/predawn-dark-color-theme.json"
       },
       {
-        "label": "Predawn Light",
+        "label": "Predawn Ember Light",
         "uiTheme": "vs",
         "path": "./themes/predawn-light-color-theme.json"
       }

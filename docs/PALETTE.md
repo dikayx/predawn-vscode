@@ -1,4 +1,4 @@
-# Predawn palette
+# Predawn Ember palette
 
 | Color | Role | Dark | Light |
 |---|---|---|---|
